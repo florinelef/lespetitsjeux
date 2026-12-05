@@ -1,6 +1,6 @@
 //récupération des mots à 5 lettres
 const url =
-	'https://raw.githubusercontent.com/words/an-array-of-french-words/master/index.json';
+	'https://jeux.florine-lefebvre.fr/index.json';
 
 function removeDiacritics(str) {
 	return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
